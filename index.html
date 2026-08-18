@@ -1,0 +1,379 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Portfolio — automatisation des processus métier</title>
+<meta name="description" content="Développement de sites et d'applications web avec automatisation : les demandes et réservations arrivent dans la base, les statuts se mettent à jour sans intervention manuelle.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:title" content="Larisa Faessel — développement et automatisation">
+<meta property="og:description" content="Sites et applications web qui suppriment les tâches manuelles. Délai — de 3 jours à 2 semaines.">
+<meta property="og:image" content="https://larisa-faessel.netlify.app/assets/og-preview.jpg">
+<meta property="og:url" content="https://larisa-faessel.netlify.app/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/assets/favicon.ico">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+
+<div class="ambient">
+  <div class="grain"></div>
+</div>
+
+<div class="flow-track" id="flowTrack">
+  <div class="flow-fill" id="flowFill"></div>
+  <div class="flow-dot" id="flowDot"></div>
+</div>
+
+<header>
+  <div class="wrap">
+    <div class="brand">catcodecat<span>.</span>dev</div>
+    <nav>
+      <a href="#projects">projets</a>
+      <a href="#automation">automatisation</a>
+      <a href="#stack">stack</a>
+      <a href="#approach">approche</a>
+      <a href="#contact">contact</a>
+    </nav>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="wrap">
+    <div class="hero-text">
+    <div class="eyebrow"><span class="dot"></span>disponible pour des projets</div>
+    <div class="name-row">
+      <h1>Larisa Faessel</h1>
+      <div class="hero-photo-small">
+        <img src="img/photo.jpg" alt="Larisa Faessel" loading="lazy">
+      </div>
+    </div>
+    <div class="role"><span id="roleText">Développeuse — automatisation des processus métier</span><span class="cursor"></span></div>
+    <p class="pitch">
+      Je conçois des sites et applications web qui automatisent les tâches répétitives
+      d'une entreprise : les demandes et réservations arrivent seules dans la base, les
+      statuts se mettent à jour sans intervention manuelle, l'administrateur voit tout dans
+      un seul panneau au lieu des emails et des tableurs. J'utilise des outils de
+      développement IA (Claude Code, Codex) comme accélérateurs — le code, l'architecture
+      et la logique restent de mon ressort.
+    </p>
+    <div class="timeline-note">Délai habituel — de 3 jours à 2 semaines.</div>
+    <div class="tags">
+      <span class="tag">React / Vite</span>
+      <span class="tag">Node.js / Express</span>
+      <span class="tag">PostgreSQL · MySQL · MongoDB · SQLite</span>
+      <span class="tag">JWT / rôles d'accès</span>
+      <span class="tag">Docker</span>
+      <span class="tag">Développement assisté par IA</span>
+    </div>
+    <a class="cta-button" href="mailto:faessel.larisa@gmail.com">Écrire</a>
+
+    <div class="pipeline">
+      <div class="pipe-node"><div class="pipe-icon">📝</div>demande</div>
+      <div class="pipe-line"><div class="pipe-packet" style="animation-delay:0s"></div></div>
+      <div class="pipe-node"><div class="pipe-icon">🗄️</div>base de données</div>
+      <div class="pipe-line"><div class="pipe-packet" style="animation-delay:0.9s"></div></div>
+      <div class="pipe-node"><div class="pipe-icon">🔔</div>statut</div>
+      <div class="pipe-line"><div class="pipe-packet" style="animation-delay:1.8s"></div></div>
+      <div class="pipe-node"><div class="pipe-icon">✅</div>traité</div>
+    </div>
+    </div>
+  </div>
+</section>
+
+<section id="projects">
+  <div class="wrap">
+    <div class="section-head">
+      <h2>Projets</h2>
+      <div class="rule"></div>
+      <div class="section-note">5 déployés</div>
+    </div>
+
+    <div class="project p-c1">
+      <div class="p-index">01</div>
+      <div>
+        <div class="p-name">Blanc Studio</div>
+        <div class="p-role">Studio de visualisation 3D et design d'intérieur</div>
+        <p class="p-desc">
+          Site vitrine avec portfolio de projets, formulaire de demande de consultation
+          et panneau d'administration pour traiter les demandes entrantes.
+        </p>
+        <div class="p-automation">
+          <b>Ce qui est automatisé</b>
+          La demande envoyée depuis le site arrive directement dans le panneau
+          d'administration avec les statuts « nouvelle / lue / traitée » — plus besoin
+          de vérifier la messagerie manuellement.
+        </div>
+        <div class="p-stack">
+          <span>React 18</span><span>Vite</span><span>React Router</span>
+          <span>Express</span><span>Docker</span><span>Tests smoke/API</span>
+        </div>
+        <div class="p-meta">
+          <div class="p-status">API + admin dashboard</div>
+          <div class="p-deadline">Délai — 3 semaines</div>
+        </div>
+      </div>
+      <div class="p-links">
+        <a href="https://blanc-studio.netlify.app/" target="_blank" rel="noopener">→ site</a>
+        <a href="https://github.com/catcodecat/Site_Vitrine_Blanc_Studio" target="_blank" rel="noopener">→ code</a>
+      </div>
+    </div>
+
+    <div class="project p-c5">
+      <div class="p-index">02</div>
+      <div>
+        <div class="p-name">Laura Del</div>
+        <div class="p-role">Consultante en IA et automatisation d'entreprise</div>
+        <p class="p-desc">
+          Site one-page présentant les services et des cas concrets d'application de l'IA,
+          un formulaire de contact connecté à une base de données, et un panneau
+          d'administration pour traiter les demandes par statut.
+        </p>
+        <div class="p-automation">
+          <b>Ce qui est automatisé</b>
+          Cycle complet de la demande : formulaire → base de données → statut
+          « nouveau / lu / traité » dans le panneau — sans aucune étape manuelle entre
+          la visite du site et la réponse au client.
+        </div>
+        <div class="p-stack">
+          <span>HTML/CSS/JS</span><span>Node · Express</span><span>SQLite</span>
+        </div>
+        <div class="p-meta">
+          <div class="p-status">contenu dynamique via API</div>
+          <div class="p-deadline">Délai — 10 jours</div>
+        </div>
+      </div>
+      <div class="p-links">
+        <a href="https://laura-del.netlify.app/" target="_blank" rel="noopener">→ site</a>
+        <a href="https://github.com/catcodecat/Site_Vitrine_Laura_Del" target="_blank" rel="noopener">→ code</a>
+      </div>
+    </div>
+
+    <div class="project p-c4">
+      <div class="p-index">03</div>
+      <div>
+        <div class="p-name">Lesson Grec</div>
+        <div class="p-role">Cours particuliers de grec</div>
+        <p class="p-desc">
+          Site vitrine de l'enseignante présentant les formats de cours, un formulaire
+          d'inscription et un formulaire de contact, dont les données sont enregistrées
+          dans une base.
+        </p>
+        <div class="p-automation">
+          <b>Ce qui est automatisé</b>
+          Les demandes de cours et les messages du formulaire de contact ne se perdent
+          plus dans la messagerie — l'enseignante les retrouve au même endroit via
+          l'interface d'administration.
+        </div>
+        <div class="p-stack">
+          <span>HTML/CSS/JS</span><span>Node · Express</span><span>SQLite</span>
+        </div>
+        <div class="p-meta">
+          <div class="p-status">demandes et contacts — en base</div>
+          <div class="p-deadline">Délai — 2 semaines</div>
+        </div>
+      </div>
+      <div class="p-links">
+        <a href="https://lesson-grec.netlify.app/" target="_blank" rel="noopener">→ site</a>
+        <a href="https://github.com/catcodecat/greek-lessons-sonia" target="_blank" rel="noopener">→ code</a>
+      </div>
+    </div>
+
+    <div class="project p-c3">
+      <div class="p-index">04</div>
+      <div>
+        <div class="p-name">Vite &amp; Gourmand</div>
+        <div class="p-role">Traiteur — projet pédagogique (épreuve finale complète)</div>
+        <p class="p-desc">
+          Application complète avec frontend et API déployée séparément, bases de données
+          relationnelle et non relationnelle, et un processus Git structuré
+          (main / develop / feature).
+        </p>
+        <div class="p-automation">
+          <b>Ce qui est automatisé</b>
+          Séparation du frontend et de l'API dans des environnements distincts
+          (Netlify + Railway) — un schéma classique de production réelle, plutôt qu'un
+          script monolithique unique.
+        </div>
+        <div class="p-stack">
+          <span>Vite</span><span>Express</span><span>MySQL</span>
+          <span>MongoDB</span><span>Railway</span>
+        </div>
+        <div class="p-meta">
+          <div class="p-status">frontend + API déployés séparément</div>
+          <div class="p-deadline">Délai — 2 semaines</div>
+        </div>
+      </div>
+      <div class="p-links">
+        <a href="https://vite-gourmand-traiteur.netlify.app/" target="_blank" rel="noopener">→ site</a>
+        <a href="https://github.com/catcodecat/vite-gourmand" target="_blank" rel="noopener">→ code</a>
+      </div>
+    </div>
+
+    <div class="project p-c2">
+      <div class="p-index">05</div>
+      <div>
+        <div class="p-name">Quai Antique</div>
+        <div class="p-role">Restaurant — projet pédagogique (cas d'examen d'entraînement)</div>
+        <p class="p-desc">
+          Système de réservation de tables avec inscription et connexion des utilisateurs,
+          pré-remplissage des données pour un client connecté, et panneau d'administration
+          protégé par le rôle « admin ».
+        </p>
+        <div class="p-automation">
+          <b>Ce qui est automatisé</b>
+          Les réservations et les comptes sont stockés dans la base avec vérification des
+          droits d'accès — le restaurant n'a plus besoin de tenir une liste de réservations
+          à la main.
+        </div>
+        <div class="p-stack">
+          <span>HTML/CSS/JS</span><span>Node · Express</span><span>PostgreSQL</span>
+          <span>JWT</span><span>Helmet</span><span>Rate limiting</span>
+        </div>
+        <div class="p-meta">
+          <div class="p-status">authentification + rôles</div>
+          <div class="p-deadline">Délai — 11 jours</div>
+        </div>
+      </div>
+      <div class="p-links">
+        <a href="https://quai-antique-projet.netlify.app/" target="_blank" rel="noopener">→ site</a>
+        <a href="https://github.com/catcodecat/Quai_Antique_Project" target="_blank" rel="noopener">→ code</a>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<section id="automation">
+  <div class="wrap">
+    <div class="section-head">
+      <h2>Pas seulement des sites</h2>
+      <div class="rule"></div>
+    </div>
+    <p class="pitch" style="margin-bottom:20px;">
+      Le site n'est que la partie visible. La même logique « formulaire → base → statut →
+      notification », que vous voyez dans les projets ci-dessus, résout aussi des tâches
+      internes de l'entreprise, là où tout se fait encore manuellement.
+    </p>
+    <div class="example-box">
+      <div class="example-label">Exemple — entreprise du bâtiment</div>
+      <p class="example-text">
+        Le chef de chantier photographie le constat de travaux réalisés et l'envoie dans
+        le chat commun. Le comptable cherche manuellement le bon message parmi des
+        centaines d'autres, saisit les données dans Excel, puis recalcule le devis.
+        En cas de retard, personne ne s'en aperçoit à temps.
+      </p>
+      <p class="example-text">
+        <b>Comment automatiser :</b> le chef de chantier envoie le constat via un
+        formulaire sur son téléphone → le fichier et les données arrivent aussitôt dans
+        la base, liés au chantier et à l'étape → le comptable voit le statut de chaque
+        chantier dans un seul panneau → si une étape est en retard, une notification part
+        automatiquement au responsable, sans rappel manuel.
+      </p>
+    </div>
+    <div class="stack-grid automation-grid" style="margin-top:24px;">
+      <div class="stack-item">
+        <div class="k">Traitement des demandes et prospects</div>
+        <div class="v">Les demandes venues du site, de l'email ou d'une messagerie arrivent
+          automatiquement dans un seul tableau ou CRM — personne ne se perd entre les canaux.</div>
+      </div>
+      <div class="stack-item">
+        <div class="k">Synchronisation des données</div>
+        <div class="v">Le site, Google Sheets, Notion ou le CRM échangent les données
+          automatiquement — plus besoin de saisir la même chose à deux endroits.</div>
+      </div>
+      <div class="stack-item">
+        <div class="k">Notifications aux clients</div>
+        <div class="v">Emails ou messages automatiques sur le statut d'une demande, réservation
+          ou commande — réduit le nombre de « où en est ma demande ? » côté support.</div>
+      </div>
+      <div class="stack-item">
+        <div class="k">Rapports périodiques</div>
+        <div class="v">Les données de différentes sources sont automatiquement compilées en
+          synthèse selon un calendrier — plus besoin de collecter les chiffres à la main.</div>
+      </div>
+      <div class="stack-item">
+        <div class="k">Traitement initial des demandes</div>
+        <div class="v">Un chatbot ou un assistant IA trie et répond aux questions courantes,
+          ne transmettant à un humain que ce qui nécessite vraiment son intervention.</div>
+      </div>
+      <div class="stack-item">
+        <div class="k">Circulation interne des documents</div>
+        <div class="v">Validations, rappels et check-lists suivent un scénario défini —
+          les tâches ne se perdent plus entre collaborateurs.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="stack">
+  <div class="wrap">
+    <div class="section-head">
+      <h2>Stack et parcours</h2>
+      <div class="rule"></div>
+    </div>
+    <div class="stack-grid automation-grid">
+      <div class="stack-item"><div class="k">Frontend</div><div class="v">React, Vite, HTML/CSS/JS</div></div>
+      <div class="stack-item"><div class="k">Backend</div><div class="v">Node.js, Express, MVC</div></div>
+      <div class="stack-item"><div class="k">Bases de données</div><div class="v">PostgreSQL, MySQL, MongoDB, SQLite</div></div>
+      <div class="stack-item"><div class="k">Sécurité</div><div class="v">JWT, bcrypt, Helmet, rate limiting</div></div>
+      <div class="stack-item"><div class="k">Déploiement</div><div class="v">Netlify, Railway, Docker</div></div>
+      <div class="stack-item"><div class="k">Outils IA</div><div class="v">Claude Code, Codex</div></div>
+    </div>
+    <div class="diploma-block">
+      <img class="diploma-img" src="img/diploma.jpg" alt="Diplôme Studi — Développeur No-Code" loading="lazy">
+      <div class="note-box">
+        Diplôme Studi — « Développeur No-Code » (Paris, 2026). Délivré au nom de naissance : Krugliak.
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="approach" class="approach">
+  <div class="wrap">
+    <div class="section-head">
+      <h2>Comment je travaille avec l'IA</h2>
+      <div class="rule"></div>
+    </div>
+    <p>
+      Les cinq projets ont été réalisés avec des outils de développement assisté par IA —
+      <strong>Claude Code</strong> et <strong>Codex</strong>. Pour moi, ce sont des
+      accélérateurs d'écriture du code, pas un substitut à la compréhension de ce qui
+      est écrit.
+    </p>
+    <p>
+      Dans chaque projet, les décisions d'architecture — structure des routes, modèle de
+      données, logique des rôles et de l'authentification — ont été prises par moi-même ;
+      j'ai débogué le code généré et documenté le résultat (schémas de base de données,
+      flux d'authentification, mesures de sécurité — dans les dossiers
+      <code>docs/</code> de chaque dépôt).
+    </p>
+    <p>
+      C'est précisément cela — piloter un outil d'IA avec une compréhension technique, et
+      non se contenter de cliquer sur « générer » — que je veux mettre en œuvre dans mon
+      travail, en particulier là où il s'agit de construire l'automatisation d'un processus
+      métier : du formulaire sur un site jusqu'au rapport ou à la notification finale.
+    </p>
+  </div>
+</section>
+
+<footer id="contact">
+  <div class="wrap">
+    <div class="section-head">
+      <h2>Contact</h2>
+      <div class="rule"></div>
+    </div>
+    <div class="contact-line">Email — <a href="mailto:faessel.larisa@gmail.com">faessel.larisa@gmail.com</a></div>
+    <div class="contact-line">GitHub — <a href="https://github.com/catcodecat" target="_blank" rel="noopener">github.com/catcodecat</a></div>
+    <div class="contact-line">LinkedIn — <a href="https://www.linkedin.com/in/larisa-faessel-4744311b7" target="_blank" rel="noopener">linkedin.com/in/larisa-faessel</a></div>
+    <div class="foot-note">Mis à jour — août 2026</div>
+  </div>
+</footer>
+
+<script src="assets/app.js"></script>
+
+</body>
+</html>
